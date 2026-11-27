@@ -6,19 +6,19 @@
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933.svg?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-A full-stack, enterprise-grade application to automate book cataloging, student/member record management, and issue/return tracking with secure CRUD operations and an intuitive real-time web dashboard.
+A full-stack application to automate book cataloging, student record management, and issue/return tracking.
 
-🔗 **Live Deployment**: [https://library-management-system-rfeo.onrender.com/](https://library-management-system-rfeo.onrender.com/)
+🔗 **Live Demo**: [https://library-management-system-rfeo.onrender.com/](https://library-management-system-rfeo.onrender.com/)
 
 ---
 
 ## 📌 Project Overview
 
-Managing institutional libraries manually is error-prone, time-consuming, and lacks real-time inventory visibility. This application solves those challenges by providing:
 - **Automated Book Cataloging**: Add, search, filter by category, and update inventory availability with automated validation.
-- **Student & Member Management**: Maintain persistent student directories with unique member IDs, department tagging, and active loan metrics.
+- **Student Record Management**: Maintain persistent student directories with unique member IDs, department tagging, and active loan metrics.
 - **Issue & Return Tracking**: Process book issues with custom due dates, calculate active loans, and monitor overdue status.
-- **Relational Integrity**: Enforced through foreign keys and transactional operations preventing negative stock or ghost records.
+- **Secure CRUD & Relational Integrity**: Backed by a MySQL relational database with foreign key constraints and transactional checks.
+- **Modular OOP Architecture**: Built with modular Java code and clean design patterns.
 
 ---
 
@@ -87,16 +87,12 @@ erDiagram
 
 ### Option A: Run Full-Stack Web App (Node.js)
 ```bash
-# 1. Clone repository
 git clone https://github.com/Nileshdsahu2362/library-management-system.git
 cd library-management-system
 
-# 2. Install dependencies
 npm install
-
-# 3. Start server
 npm start
-# App opens at http://localhost:3000
+# Opens at http://localhost:3000
 ```
 
 ### Option B: Run Java & MySQL Backend
@@ -110,14 +106,3 @@ javac -d bin src/main/java/com/library/model/*.java src/main/java/com/library/da
 # 3. Execute Application
 java -cp bin com.library.Main
 ```
-
----
-
-## 👨‍💻 Author
-
-**Nilesh Sahu**  
-*B.Tech in Artificial Intelligence & Data Science (2026)*  
-- **Live Demo**: [Central Library Desk](https://library-management-system-rfeo.onrender.com/)  
-- **GitHub**: [@Nileshdsahu2362](https://github.com/Nileshdsahu2362)  
-- **LinkedIn**: [Nilesh Sahu](https://www.linkedin.com/in/nilesh-sahu-73b347251/)  
-- **Email**: nileshsahu820939@gmail.com
